@@ -1,0 +1,10 @@
+openai
+langchain
+streamlit
+fastapi
+uvicorn
+beautifulsoup4
+requests
+sqlalchemy
+pytest
+pydantic
